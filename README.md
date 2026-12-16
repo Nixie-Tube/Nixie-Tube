@@ -1,1 +1,1 @@
-<p  align="center"><br/>Currently, the weather is: <b> -9°C, <i>few clouds</i></b></br>Today, the sun rises at <b>07:29</b> and sets at <b>16:50</b>.</p>
+<p  align="center"><br/>Currently, the weather is: <b> -8°C, <i>clear sky</i></b></br>Today, the sun rises at <b>07:29</b> and sets at <b>16:50</b>.</p>
